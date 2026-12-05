@@ -2036,8 +2036,8 @@ The protection on the disks released from 1988 and later is based on "bad GCR", 
 <section class="page" id="rainbow" data-title="Rainbow Arts (RADWAR/BETASKIP)" hidden>
 <p class="kicker">Copy Protection</p>
 
-<h1>Rainbow Arts (RADWAR)</h1>
-<div class="prose"><b>Rainbow Arts (RADWAR) Protection</b><br/>
+<h1>Rainbow Arts (RADWAR/BETASKIP)</h1>
+<div class="prose"><b>Rainbow Arts (RADWAR/BETASKIP) Protection</b><br/>
 <p><b><i>News: The programmer for the Rainbow Arts protection has been found by Quader!  He has sent us the source for the reading/creating of the later track 18 'bad GCR' protection and is searching for the older sources.  The later version of this appears to be the same protection as used in "Iron Lord" which identifies itself as "RADWAR".  This seems to be called "BETASKIP" on their website.</i></b></p>
 <p>There are two main versions that I have found in the wild on this one and one variant that might be earlier is used on the original release of Turrican.  This protection was used on Rainbow Arts, Magic Bytes, and Time Warp disks (all PAL releases).</p>
 <p>The first version is used on disks released in 1987-1988.  It contains an precise sync length check on track 36 and also check for track alignment across several tracks (at least between track 18-36). Both must pass, or the disk is formatted (!) and the C64 reset.<br/><br/>Remasters and emulators both will run these disks after the sync length is adjusted to the timing check routines and track alignment is maintained.  It must usually be adjusted because the length check is very exacting, and reading (or writing) an exact sync length is very tough on the belt-driven 1541 and emulators have their own timing (if they even support the method used to count it in this code). You can write a working version with nibtools, but only with track alignment (index hole sensor) or use LordCrass' Sniper copier to re-align it, then you must also correct the density on track 36 to 2, as it is detected wrong due to being a nonstandard track.<br/><br/>
