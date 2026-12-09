@@ -2531,7 +2531,7 @@
 {"id":"2618","title":"Project: Space Station","publisher":"Avantage","year":"1987","protection":"none","contributor":"jerry, sbegue","notes":"cifo - verified","verified":"1","timestamp":"2025-10-16 16:30:08","added":"2009-01-23 20:25:52"},
 {"id":"2619","title":"Q-Bopper","publisher":"Accellerated Software","year":"1983","protection":"checks errors on t15, alternate is different layout and checks errors on track 1","contributor":"jerry, ccoder","notes":"cifo","verified":"0","timestamp":"2025-10-16 16:30:08","added":"2009-01-23 20:42:35"},
 {"id":"2620","title":"Questmaster I: The Prism of Hekeulotal","publisher":"Miles Computing","year":"1990","protection":"none","contributor":"jerry","notes":"cifo","verified":"0","timestamp":"2025-10-16 16:30:08","added":"2009-01-23 20:45:35"},
-{"id":"2621","title":"Reach for the Stars (V3.0)","publisher":"SSG","year":"1986","protection":"none","contributor":"jerry","notes":"cifo","verified":"0","timestamp":"2025-10-16 16:30:08","added":"2009-01-23 20:58:42"},
+{"id":"2621","title":"Reach for the Stars (V3.0)","publisher":"SSG","year":"1986","protection":"none","contributor":"jerry,gloupy","notes":"cifo","verified":"1","timestamp":"2026-12-08 20:37:33","added":"2009-01-23 20:58:42"},
 {"id":"2622","title":"Rings of Medusa (V2.06)","publisher":"Starbyte \/ Digitek","year":"1990","protection":"manual lookup","contributor":"jerry","notes":"cifo","verified":"0","timestamp":"2025-10-16 16:30:08","added":"2009-01-23 21:03:13"},
 {"id":"2623","title":"Ripper","publisher":"Avalon Hill","year":"1984","protection":"none","contributor":"jerry","notes":"cifo","verified":"0","timestamp":"2025-10-16 16:30:08","added":"2009-01-23 21:06:58"},
 {"id":"2624","title":"Quest for the Holy Grail","publisher":"Mastertronic","year":"1984","protection":"none","contributor":"jerry, bremer","notes":"cifo - verified -  title screen just says \"Holy Grail\"","verified":"1","timestamp":"2025-10-16 16:30:08","added":"2009-01-24 11:11:31"},
@@ -3678,6 +3678,7 @@
 {"id":"3835","title":"Depths of Zimroel","publisher":"Crystal Microsoft","year":"","protection":"checks errors on t35","contributor":"rio","notes":"cifo","verified":"0","timestamp":"2026-11-15 20:15:54","added":"2026-11-15 20:15:54"},
 {"id":"3836","title":"First Strike","publisher":"Crystal Microsoft","year":"","protection":"","contributor":"rio","notes":"cifo","verified":"0","timestamp":"2026-11-15 20:17:53","added":"2026-11-15 20:17:53"},
 {"id":"3837","title":"Maze Raze","publisher":"Pacific Coast Software","year":"","protection":"","contributor":"rio","notes":"cifo","verified":"0","timestamp":"2026-11-15 20:20:25","added":"2026-11-15 20:20:25"},
-{"id":"3838","title":"Spy Vs. Spy (PAL)","publisher":"Ozisoft\/First Star","year":"1984","protection":"checks custom track 36","contributor":"rio","notes":"cifo","verified":"0","timestamp":"2026-11-15 20:24:31","added":"2026-11-15 20:24:31"}
+{"id":"3838","title":"Spy Vs. Spy (PAL)","publisher":"Ozisoft\/First Star","year":"1984","protection":"checks custom track 36","contributor":"rio","notes":"cifo","verified":"0","timestamp":"2026-11-15 20:24:31","added":"2026-11-15 20:24:31"},
+{"id":"3839","title":"Star Trek","publisher":"Interceptor","year":"1983","protection":"none","contributor":"gloupy","notes":"cifo - there are errors on tracks 27-31 but they do not contain data and are not checked as protection","verified":"0","timestamp":"2026-12-08 20:34:13","added":"2026-12-08 20:34:13"}
 ]
 
